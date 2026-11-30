@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cybersecurity Quiz</string>
+
+    <!-- Main / registration -->
+    <string name="main_title">Cybersecurity Quiz</string>
+    <string name="main_footer">10 questions  |  Multiple choice  |  Live and offline</string>
+    <string name="main_subtitle">Smart Learning &amp; Trivia Assessment Hub\nEnter your details to begin the assessment.</string>
+    <string name="hint_name">Full name</string>
+    <string name="hint_student_id">Student ID</string>
+    <string name="hint_programme">Programme / Group (e.g. CBS6)</string>
+        <string name="difficulty_label">Difficulty level</string>
+    <string name="diff_mixed">Mixed</string>
+    <string name="diff_easy">Easy</string>
+    <string name="diff_medium">Medium</string>
+    <string name="diff_hard">Hard</string>
+    <string name="start_assessment">Start Assessment</string>
+    <string name="error_name_empty">Name cannot be empty</string>
+    <string name="error_name_invalid">Use letters only (min. 3 characters)</string>
+    <string name="error_id_empty">Student ID cannot be empty</string>
+    <string name="error_id_invalid">5-15 letters or digits, no spaces</string>
+    <string name="error_programme_empty">Programme cannot be empty</string>
+    <string name="error_fix_fields">Please correct the highlighted fields</string>
+
+    <!-- Quiz -->
+    <string name="loading_questions">Fetching your questions...</string>
+    <string name="progress_format">Question %1$d of %2$d</string>
+    <string name="score_format">Score %1$d</string>
+    <string name="next">Next</string>
+    <string name="finish">Finish</string>
+    <string name="retry">Retry</string>
+    <string name="select_answer_first">Please pick an answer first</string>
+    <string name="toast_correct">Correct! Well done.</string>
+    <string name="toast_wrong">Wrong! The answer is: %1$s</string>
+            <string name="error_network">No internet connection. Showing built-in cybersecurity questions.</string>
+    <string name="error_parse">Unexpected data from the server. Showing built-in cybersecurity questions.</string>
+    <string name="error_busy">The question server is busy (rate limit). Showing built-in questions.</string>
+    <string name="error_server">The question server is unavailable. Showing built-in questions.</string>
+    <string name="toast_relaxed">Not enough questions at that difficulty, so a mixed set is used.</string>
+    <string name="toast_waiting">Server busy, trying again in a few seconds...</string>
+    <string name="source_live">Cybersecurity  |  Live API</string>
+    <string name="source_builtin">Cybersecurity  |  Built-in</string>
+    <string name="option_a">A    %1$s</string>
+    <string name="option_b">B    %1$s</string>
+    <string name="option_c">C    %1$s</string>
+    <string name="option_d">D    %1$s</string>
+    <string name="cd_waiting">Waiting for your answer</string>
+    <string name="cd_correct">Correct answer</string>
+    <string name="cd_wrong">Wrong answer</string>
+
+    <!-- Result -->
+    <string name="result_title">Assessment Results</string>
+    <string name="result_header_format">%1$s  |  %2$s  |  %3$s\nDifficulty: %4$s</string>
+    <string name="percent_format">%1$.0f%%</string>
+    <string name="score_detail_format">%1$d correct  /  %2$d incorrect  /  %3$d total</string>
+    <string name="msg_excellent">Excellent work!</string>
+    <string name="msg_good">Good effort - keep practising!</string>
+    <string name="msg_keep_trying">Keep trying - you will improve!</string>
+    <string name="breakdown_header">Question Breakdown</string>
+    <string name="breakdown_question">%1$d. %2$s</string>
+    <string name="your_answer">Your answer: %1$s</string>
+    <string name="status_correct">Correct</string>
+    <string name="correct_answer_was">Correct answer: %1$s</string>
+    <string name="restart_assessment">Restart Assessment</string>
+    <string name="back_home">Back to Home</string>
+</resources>

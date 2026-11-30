@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Landscape: smaller logo, buttons and text so more of each screen fits without scrolling -->
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="logo_size">64dp</dimen>
+    <dimen name="logo_padding">12dp</dimen>
+    <dimen name="title_size">22sp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="option_min_height">44dp</dimen>
+    <dimen name="question_text_size">16sp</dimen>
+    <dimen name="gauge_size">120dp</dimen>
+    <dimen name="percent_text_size">30sp</dimen>
+    <dimen name="max_content_width">560dp</dimen>
+</resources>

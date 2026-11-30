@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark midnight + hot pink (cyan secondary) "security console" palette -->
+    <color name="primary">#FF5CAA</color>
+    <color name="primary_dark">#FF9CCB</color>
+    <color name="on_primary">#2A0518</color>
+    <color name="accent">#22D3EE</color>
+    <color name="background">#0B0A1C</color>
+    <color name="card">#171630</color>
+    <color name="stroke">#3A2A55</color>
+    <color name="chip_bg">#3D1632</color>
+    <color name="text_primary">#E8EEF8</color>
+    <color name="text_secondary">#A99CC4</color>
+    <color name="correct_green">#34D399</color>
+    <color name="wrong_red">#FF7A59</color>
+    <color name="neutral_grey">#7C7399</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="logo_shield_dark">#8A1F5C</color>
+    <color name="on_correct">#04261A</color>
+    <color name="on_wrong">#2B0A10</color>
+
+    <color name="gradient_top">#2B1238</color>
+    <color name="gradient_bottom">#0B0A1C</color>
+</resources>
