@@ -10,11 +10,6 @@ import androidx.databinding.DataBindingUtil
 import com.gmi.trivia.databinding.ActivityResultBinding
 import com.gmi.trivia.databinding.ItemBreakdownBinding
 
-/**
- * Screen 3 - Performance Analytics & Breakdown.
- * Calculates the percentage score, lists every question as correct / incorrect inside a
- * scrollable page and lets the user restart the assessment.
- */
 class ResultActivity : AppCompatActivity() {
 
     companion object {

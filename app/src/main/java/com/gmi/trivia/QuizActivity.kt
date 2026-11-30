@@ -24,13 +24,6 @@ import com.google.android.material.snackbar.Snackbar
 import org.json.JSONException
 import org.json.JSONObject
 
-/**
- * Screen 2 - Web-Connected Trivia Quiz Hub.
- * Downloads questions from the Open Trivia DB REST API with Volley, keeps the security-related
- * ones and tops the quiz up to 10 questions from the built-in CyberBank. Each question is
- * rendered with Data Binding; answers are validated / scored, the feedback ImageView is updated
- * and Toast / Snackbar popups are shown. The quiz state survives screen rotation.
- */
 class QuizActivity : AppCompatActivity() {
 
     companion object {

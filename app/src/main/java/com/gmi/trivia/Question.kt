@@ -2,11 +2,7 @@ package com.gmi.trivia
 
 import java.io.Serializable
 
-/**
- * Model for one trivia question. Serializable so the whole list can travel
- * from QuizActivity to ResultActivity inside a Bundle.
- * The generated getters are used directly by the Data Binding expressions in activity_quiz.xml.
- */
+
 class Question(
     val text: String,
     val correctAnswer: String,

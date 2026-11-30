@@ -1,14 +1,7 @@
 package com.gmi.trivia
 
-/**
- * Built-in cybersecurity question bank.
- * Open Trivia DB has no cybersecurity category, so these questions are bundled with the app.
- * They are mixed with the questions downloaded by Volley, and they also act as the
- * offline fallback when the network request fails.
- */
 object CyberBank {
 
-    /** Words used to keep only security-related questions from the downloaded Computers category. */
     private val SECURITY_KEYWORDS = listOf(
         "secur", "cyber", "encrypt", "decrypt", "cipher", "crypto", "password", "hack", "virus", "malware",
         "firewall", "phish", "authenticat", "trojan", "worm", "spyware", "ransom", "vpn", "ssl", "tls",

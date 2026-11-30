@@ -3,17 +3,11 @@ package com.gmi.trivia
 import android.content.Intent
 import android.os.Bundle
 import android.util.Log
-import android.view.View
 import androidx.appcompat.app.AppCompatActivity
 import androidx.databinding.DataBindingUtil
 import com.gmi.trivia.databinding.ActivityMainBinding
 import com.google.android.material.snackbar.Snackbar
 
-/**
- * Screen 1 - User Registration & Entrance.
- * Collects and validates the student details, logs every lifecycle callback,
- * then starts the quiz session by sending the details to QuizActivity in an Intent Bundle.
- */
 class MainActivity : AppCompatActivity() {
 
     companion object {
