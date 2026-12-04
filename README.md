@@ -1,4 +1,4 @@
-<img width="475" height="951" alt="image" src="https://github.com/user-attachments/assets/dad30425-bb72-46d3-99e9-2a28c999e6fa" />
+<img width="237.5" height="475.5" alt="image" src="https://github.com/user-attachments/assets/dad30425-bb72-46d3-99e9-2a28c999e6fa" />
 
 Smart Learning & Trivia Assessment Hub (Cybersecurity Quiz)
 
